@@ -1,0 +1,93 @@
+ Lineal Regression (CHECK)
+ GD (CHECK)
+ SGD (CHECK)
+
+CLASSIFICATION
+
+1. Grid Search
+ SVM
+ Arboles de decisión (CHECK)
+ Random Forest (CHECK)
+ KNN (k-nearest neighbor)(CHECK)
+ ANN (Artificial neutral network) (CHECK)
+
+2. Random Search
+ Random Forest (CHECK)
+ SVM
+ KNN (CHECK)
+ ANN (CHECK)
+
+3. Hyperband
+ Random Forest (CHECK)
+ SVM
+ KNN (CHECK)
+ ANN (CHECK)
+
+4. BO-GP
+skopt.BayesSearchCV
+ Random Forest (CHECK)
+ SVM
+ KNN
+skopt.gp_minimize
+ Random Forest
+ SVM
+ KNN
+ ANN
+
+5. BO-TPE
+ Random Forest
+ SVM
+ KNN
+ ANN
+
+6. PSO
+ Random Forest
+ SVM
+ KNN
+ ANN
+
+7. Genetic Algorithn
+DEAP
+ Random Forest
+ SVM
+ KNN
+ ANN
+TPOT
+ Random Forest
+ SVM
+ KNN
+ ANN
+
+ REGRESSORS
+
+ Fold Cross-Validation
+ Random Forest
+ SVM
+ KNN
+ ANN
+
+clustering
+k-means
+PCA
+clustering jerárquico aglomerativo
+DBScan
+reducción de dimensionalidad
+Redes neuronales
+
+
+--------------------------------------------------------------------------------------------
+
+Tiempos Decision Tree
+Entrenamiento 5' 7.8''
+Curva de aprendizaje 20' 2.7''
+
+Tiempos SGD
+Entrenamiento 2' 52.8''
+Curva de aprendizaje 9' 59.9''
+
+Curva de aprendizaje combinada 90' 36.9'
+
+Tiempos Random Forest (Random Search)
+Entrenamiento 62' 22.7''
+Curva de aprendizaje 23' 39.8''
+
